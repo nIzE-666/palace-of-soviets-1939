@@ -1,0 +1,5 @@
+# Preserve exact source and manifest bytes on every platform.
+* -text
+*.jpg binary
+*.png binary
+*.woff2 binary

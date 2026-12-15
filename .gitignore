@@ -1,0 +1,16 @@
+*.blend
+*.blend[0-9]
+*.zip
+*.pdf
+*.mp4
+*.flac
+*.hdr
+*.exr
+*.pyc
+__pycache__/
+.cache/
+.build/
+out/
+assembled/
+.DS_Store
+Thumbs.db
