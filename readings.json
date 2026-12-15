@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "limits": "Parallel accounts of the same design problem. Neither dates of revision nor concentric measurement lines are inferred.",
+  "sources": {
+    "proceedings": {
+      "publisher": "Издательство Академии архитектуры СССР",
+      "title": "Архитектура Дворца Советов. Материалы V пленума правления Союза советских архитекторов СССР, 1–4 июля 1939 г.",
+      "year": 1939,
+      "source": "https://tehne.com/library/arhitektura-dvorca-sovetov-materialy-v-plenuma-pravleniya-soyuza-sovetskih-arhitektorov-sssr-1-4-iyulya-1939-goda-moskva-1939",
+      "scan": "Некрасовка"
+    },
+    "lighting": {
+      "journal": "Электричество",
+      "issue": 5,
+      "year": 1939,
+      "article": "Освещение Дворца Советов СССР и научная база проектирования",
+      "pages": [
+        3,
+        9
+      ],
+      "source": "https://www.booksite.ru/elektr/1939/1939_5.pdf#page=7"
+    }
+  },
+  "diameter_m": [
+    {
+      "author": "Б. М. Иофан",
+      "value": 120,
+      "approximate": false,
+      "book": "proceedings",
+      "printed_page": 18,
+      "pdf_leaf": 20,
+      "link": "https://tehne.com/event/arhivsyachina/arhitektura-dvorca-sovetov-1939#iofan"
+    },
+    {
+      "author": "В. Г. Гельфрейх",
+      "value": 140,
+      "approximate": false,
+      "book": "proceedings",
+      "printed_page": 29,
+      "pdf_leaf": 31,
+      "link": "https://tehne.com/event/arhivsyachina/arhitektura-dvorca-sovetov-1939#gelfreih"
+    },
+    {
+      "author": "А. А. Труханов",
+      "value": 160,
+      "approximate": true,
+      "book": "lighting",
+      "pdf_leaf": 7,
+      "location": "upper left column"
+    }
+  ],
+  "published_program": {
+    "capacity_great_hall": 21000,
+    "capacity_small_hall": 6000,
+    "height_including_monument_m": 415,
+    "monument_height_m": 100,
+    "book": "proceedings",
+    "printed_page": 7,
+    "pdf_leaf": 9
+  },
+  "arena_diameter": {
+    "value_m": 42,
+    "book": "proceedings",
+    "printed_page": 30,
+    "pdf_leaf": 32
+  }
+}
