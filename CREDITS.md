@@ -13,3 +13,9 @@ The counting grid, prop designs, renders, comparison diagram and code are new AI
 Обложка и диаграмма / Editorial graphics: [Cormorant Garamond](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) and [IBM Plex Sans](https://github.com/IBM/plex/blob/master/LICENSE.txt), [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/). Надписи на клавишах смоделированы отдельно. / Key legends use original mesh geometry.
 
 Общая открытая лицензия не предоставляется. У внешних источников свои условия. / No blanket open licence is granted. Linked sources retain their own terms.
+
+## С улицы / из кресла · From the street / From a seat
+
+Шкала и визуализация сделаны для этой витрины. Источник высоты и вместимости указан в [заметках](docs/diameters.md). Условный интерьер не воспроизводит историческую архитектуру.
+
+The scale graphic and hall illustration were created for this showcase. Historical dimensions and seating capacity are sourced in the [notes](docs/diameters.md#english). The imagined interior does not reproduce historical architecture.

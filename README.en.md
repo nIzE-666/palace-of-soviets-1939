@@ -2,6 +2,14 @@
 
 [Русский](README.md) · [Three diameters](docs/diameters.md#english) · [Build in Blender](docs/build.md)
 
+## From the street / From a seat
+
+![Left: the Palace’s proposed height compared with a person. Right: an imagined view from row 47 of the Small Hall.](images/scale-and-hall-en.jpg)
+
+**From the street.** The proposed total height was 415 m, including a 100 m monument. Its base is therefore marked at 315 m. [Sources](docs/diameters.md#english).
+
+**From a seat.** The view is from row 47 of an imagined 6,000-seat hall. Only the Small Hall’s proposed capacity is historical. The seating layout, lighting and finishes are invented.
+
 ![One red seat in a field of green chairs. A counting model, not a plan of the Great Hall](images/jacket-en.jpg)
 
 **How far back can you go before you lose sight of a single seat?** Keep an eye on the red chair.
