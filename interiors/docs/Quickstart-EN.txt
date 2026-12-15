@@ -1,0 +1,67 @@
+﻿PALACE OF SOVIETS  /  MOSCOW  /  1939
+Interiors  •  Quick start
+
+For viewing, open ../01-Model/Palace-1939-Interiors.blend.
+The .blend in assets is the unmodified exterior used as the rebuild input.
+Two scenes coexist in the final file. The interior is active. Do not stack
+the scenes: the separate exterior model has blind masses at its base.
+
+Select frames 1 through 100 to switch between static cameras. This is not
+a film. Numpad 0 enters the active camera. Without a keypad, use the View
+menu in the 3D viewport and choose Cameras > Active Camera. Suggested stops:
+27, 23, 25, 12, 19, 06, 01, 10, 42, 28, 37, 45, 65, 68, 97, 78.
+The optional second still of camera 99 hides 2,506 removable chairs.
+The two panorama views T1 and T2 come from temporary cameras in the exterior.
+
+The 1939 proceedings are the main historical source. The evidence ledger
+uses Cyrillic А (documented), П (read from a plan or section), И (modern
+interpretation), and ? (unknown) for each of 39 groups. This is a study of
+an unbuilt proposal. It does not claim a completed archival floor schedule,
+exact seat plan, construction drawings or a certified egress study.
+All three service rings and one illustrative high-rise level have invented
+elevations or partitions. The offices are not repeated up the full tower.
+Lighting, reliefs, furniture and many details are modern design studies.
+
+Optional integrity check before edits: python3 check_files.py
+To check the image set: python3 check_files.py ../03-Views
+
+Rebuild with Python 3.10+ and Blender 4.3.2, from the extracted folder.
+Use a new output folder every time. Omit --build-only to run the core QA:
+
+python3 rebuild.py --blender /path/to/blender --output basic --build-only
+python3 rebuild.py --blender /path/to/blender --output rebuilt --supplement --lines-of-sight
+
+The latter includes all checks and the 14 layered drawings. The comparison
+tests geometry, placements and other scene data rather than file compression.
+On Windows substitute py -3 for python3, and quote paths with spaces.
+For a printable walkthrough profile, open the companion Sections PDF.
+To make a new copy with one of the tested walks visible as a viewport guide:
+
+blender -b rebuilt/Palace-1939-Interiors.blend --disable-autoexec --python-exit-code 1 -P scripts/walkline.py -- --pick 4 --output Walk04.blend
+
+A viewport guide does not modify the supplied .blend or its render settings.
+The line is raised 0.28 m above the sampled polyline. The amber posts show
+the successive stops. It is visible through geometry, not part of the walls.
+
+Rooms.svg and Rooms.txt form a wayfinding key for the 144 service bays
+and 16 sectors of the single hypothetical tower tier. Reference routes,
+Blender object names, metric locations and local viewpoints are listed.
+The sectors are a modelling choice, not historical room numbers.
+blender -b rebuilt/Palace-1939-Interiors.blend --disable-autoexec --python-exit-code 1 -P scripts/directory.py -- RoomIndex
+
+Render one batch or the complete set, on CPU:
+python3 scripts/edition.py --blender /path/to/blender --model rebuilt/Palace-1939-Interiors.blend --output rebuilt/gallery --parts all
+
+For typesetting only, use ReportLab, Pillow and NumPy. The two font families
+are distributed unmodified with their SIL OFL 1.1 notices in book/fonts.
+python3 book/plates.py rebuilt Sections-Local.pdf
+python3 book/atlas.py rebuilt Atlas-Local.pdf
+
+The atlas requires all 103 final JPEGs in rebuilt/gallery. Copy the
+images from ../03-Views or generate them as described above.
+The two reference PDFs and the original image gallery do not need Python.
+See README-RU.txt for the full guide; Research.txt links to primary sources.
+
+Plate 53: --local-lights also excludes rectangular studio fill panels
+from glossy rays in the fireplace mirror, compensating the room by +0.235 EV.
+Diffuse lighting, the chandeliers and model geometry are untouched.

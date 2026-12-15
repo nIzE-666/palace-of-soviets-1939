@@ -1,6 +1,6 @@
 # Один файл, две сцены · One file, two scenes
 
-[RU](../README.md) / [EN](../README.en.md) / [Данные · Evidence](../data/readings.json)
+[EN](../README.md) / [RU](../README.ru.md) / [Данные · Evidence](../data/readings.json)
 
 **Готовая модель.** `One-in-21000.blend` находится в релизе. Её можно смотреть без скриптов и без внешних ресурсов. Выберите сцену A или B в верхнем меню Blender. Чтобы сменить камеру, выделите A1, A2, A3, B1 или B2 в Outliner и нажмите `Ctrl+Num 0`. На ноутбуке команду можно найти через `F3` → «Сделать активной камерой» / «Set Active Object as Camera». `F12` рассчитает кадр.
 

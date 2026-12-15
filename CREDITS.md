@@ -1,21 +1,33 @@
-# Авторы и материалы · Credits and materials
+# Credits, Sources & Terms · Авторы, источники и условия
 
-[RU](README.md) / [EN](README.en.md) / [Источники по страницам · Evidence by page](docs/diameters.md)
+[English README](README.md) · [Русский README](README.ru.md) · [Interactive Atlas ↗](https://nize-666.github.io/palace-of-soviets-1939/) · [Evidence by Page](docs/diameters.md)
 
-Исторический проект Дворца Советов: Борис Иофан, Владимир Щуко, Владимир Гельфрейх. Сведения о предполагаемой вместимости и размерах взяты из докладов 1939 года и отдельной статьи А. А. Труханова. Мы приводим ссылки и короткие фрагменты для сопоставления разных показаний, а не копии проектных листов.
+## Historical Attribution
 
-Historical palace design: Boris Iofan, Vladimir Shchuko and Vladimir Gelfreikh. The 1939 proceedings and a separate lighting paper by A. A. Trukhanov supply the numerical evidence. Links and short quotations support a comparison of differing accounts.
+Historical architectural proposal (Moscow, 1939): **Boris Iofan, Vladimir Shchuko, and Vladimir Gelfreikh**, with acoustic, lighting, stage-machinery, and structural reports by **G. B. Krasin, A. V. Pekarev, I. V. Ekskuzovich, and A. A. Trukhanov**.
 
-Цифровая счётная сетка, модели бытовых предметов, фотографии виртуальных сцен, диаграмма и скрипты созданы специально для этой работы с помощью ИИ. Облики предметов условны. Здесь нет воссозданных контуров здания, чертежей архитекторов, готовых моделей третьих лиц, архивных изображений, внешних текстур, шрифтовых файлов или музыки.
+Primary published sources cited in this repository:
+- *Архитектура Дворца Советов. Материалы V пленума правления Союза советских архитекторов СССР, 1–4 июля 1939 г.* Moscow: Academy of Architecture of the USSR, 1939 ([Tehne digital reproduction](https://tehne.com/event/arhivsyachina/arhitektura-dvorca-sovetov-1939) · [Wayback Machine mirror](https://web.archive.org/web/*/https://tehne.com/event/arhivsyachina/arhitektura-dvorca-sovetov-1939)).
+- A. A. Trukhanov, *"Освещение Дворца Советов СССР и научная база проектирования"*, *Elektrichestvo*, 1939, No. 5, pp. 3–9 ([Booksite PDF](https://www.booksite.ru/elektr/1939/1939_5.pdf#page=7)).
+- RGANTD (*Russian State Archive of Scientific and Technical Documentation*), architectural acoustics records, Fond 252, op. 3-1, d. 1, 4, 13 ([archive note](https://rgantd.ru/arh-docs/arkhitektura/iz-istorii-razvitiya-arkhitekturnoy-akustiki/)).
 
-The counting grid, prop designs, renders, comparison diagram and code are new AI-assisted studies. No palace geometry, original architectural plates, third-party models, archival images, external textures, font files or music are included.
+Links and short numerical readings are provided for verification; no archival plates or third-party copyrighted photographs are redistributed.
 
-Обложка и диаграмма / Editorial graphics: [Cormorant Garamond](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) and [IBM Plex Sans](https://github.com/IBM/plex/blob/master/LICENSE.txt), [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/). Надписи на клавишах смоделированы отдельно. / Key legends use original mesh geometry.
+## Two Editions in This Repository
 
-Общая открытая лицензия не предоставляется. У внешних источников свои условия. / No blanket open licence is granted. Linked sources retain their own terms.
+1. **Palace of Soviets · 1939 Complete Interiors Edition (`v2.0.0`, `interiors/`, Web Atlas, Releases)**
+   - Procedural Blender 4.3.2 interior reconstruction of 39 functional zones (`A`–`K`), 31,400 verified Geometry Nodes seats, 103 Cycles/AgX views, 14 mesh-derived vector sections, 10 verified architectural walks, 3 *Three Distances* lighting studies (`2560×1440`), and the standalone offline HTML guide.
+   - Every zone carries an explicit four-level confidence ledger (**А** documented · **П** plan/section-derived · **И** modern interpretation · **?** unknown) in [`interiors/docs/Zones.txt`](interiors/docs/Zones.txt).
+2. **One Seat in 21,000 (`v1.0.0`, `src/`, `data/`)**
+   - Standalone Blender 4.3.2 scale study comparing a single seat against a 21,000-chair counting grid (`210 × 100`), the three conflicting 1939 hall diameters (`120 m`, `140 m`, `~160 m`), and a close-up late-1930s writing desk with 40 geometric Cyrillic typewriter keys.
 
-## С улицы / из кресла · From the street / From a seat
+## Production & Visual Method
 
-Шкала и визуализация сделаны для этой витрины. Источник высоты и вместимости указан в [заметках](docs/diameters.md). Условный интерьер не воспроизводит историческую архитектуру.
+All 3D geometry, procedural shaders, Blender Python scripts, rendered views, vector sections, layout books, and editorial graphics were created specifically for this project with AI assistance. No third-party 3D models, scanned photogrammetry, external stock textures, or archival scans are embedded.
 
-The scale graphic and hall illustration were created for this showcase. Historical dimensions and seating capacity are sourced in the [notes](docs/diameters.md#english). The imagined interior does not reproduce historical architecture.
+Framing for the *Three Distances* lighting studies (`05-Study`) studied the eye-level depth composition of Sharif Shameem's *Sutro Baths* reconstruction as a camera-blocking reference only; no external frames, geometry, or audio are included.
+
+## Typography & Licensing
+
+- Editorial typography and PDF monographs use **[Cormorant Garamond](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt)** and **[IBM Plex Sans](https://github.com/IBM/plex/blob/master/LICENSE.txt)** under the **[SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)**. Typewriter key legends in `B2` / `Study C` are modeled directly as 3D mesh geometry.
+- **Terms:** No blanket open-source license is granted over the complete models, books, or renders unless explicitly stated otherwise. Linked primary historical sources retain their own terms.
